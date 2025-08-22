@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="양효정">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Favicons -->
+    <link rel="icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="./img/apple-icon-png">
+
+    <!-- css -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/app.css">
+    <!-- css end -->
+    <title>양효정 포폴</title>
+</head>
+<body>
+
+    <header id="header" class="sticky-top">
+        <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+            <div class="container">
+                <!-- <a href="#" class="navbar-brand"><img src="./img/logo.gif" alt=""></a> -->
+                 <a href="#" class="navbar-brand logo-font">Centum</a>
+                 <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false">
+                    <span class="navbar-toggler-icon"></span>
+                 </button>
+
+                 <div id="navbarNav" class="collapse navbar-collapse">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a href="" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="" class="nav-link">About</a></li>
+                        <li class="nav-item dropdown">  
+                            <a href="#portfolio" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" role="button" id="navbarDropdown" aria-expanded="false">Portfolio</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#portfolio">디자인</a></li>
+                                <li><a class="dropdown-item" href="">영상</a></li>
+                                <li><a class="dropdown-item" href="">피그마</a></li>
+                                <li><hr class="dropdown-driver"></li>
+                                <li><a class="dropdown-item" href="https://www.daum.net" target="_blank">WEB</a></li>
+                            </ul>
+                       </li>
+
+                        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+
+
+                    <form class="d-flex">
+                        <input type="search" class="form-control me-2" placeholder="검색하세요">
+                        <button type="submit" class="btn btn-outline-success">Search</button>
+                    </form>
+
+                 </div>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="my-5">
+        <section>
+            <!-- Carousel start -->
+    
+            <!-- <div id="demo" class="carousel slide" data-bs-ride="carousel"> -->
+
+             <!-- Indicators/dots -->
+                <!-- <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+                </div> -->
+
+             <!-- The slideshow/carousel -->
+                <!-- <div class="carousel-inner">
+                    <div class="carousel-item active"  data-bs-interval="2000">
+                        <img src="./img/carousel-1-1280x856.jpg" alt="" class="d-block w-100">
+                        <div class="carousel-caption">
+                            <h3>Hello Busan 1</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                        </div>
+                    </div>
+            
+                    <div class="carousel-item" data-bs-interval="2000">
+                        <img src="./img/carousel-2-1280x856.jpg" alt="" class="d-block w-100">
+                        <div class="carousel-caption">
+                            <h3>Hello Busan 2</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item" data-bs-interval="2000">
+                        <img src="./img/carousel-3-1280x856.jpg" alt="" class="d-block w-100">
+                        <div class="carousel-caption">
+                            <h3>Hello Busan 3</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                        </div>
+                    </div>
+
+                </div> -->
+
+                <!-- Left and righr controls/icons -->
+                <!-- <button class="carousel-control-prev" data-bs-target="#demo" data-bs-slide-to="prev" type="button"><span class="carousel-control-prev-icon"></span></button>
+                <button class="carousel-control-next" data-bs-target="#demo" data-bs-slide-to="next" type="button"><span class="carousel-control-next-icon"></span></button>
+
+            </div> -->
+
+            <!-- Carousel end -->
+        </section>
+
+        <section id="hero" class="hero">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-7 order-1 order-lg-0">
+                        <img src="./img/carousel-1-1280x856.jpg" alt="" class="img-fluid">
+                    </div>
+                    <div class="col-md-5 order-0 order-lg-1">
+                        <h1 class="mt-5">Busan</h1>
+                        <p class="mt-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam quidem earum quae aperiam fugiat deleniti, rerum natus? Corrupti, minima perspiciatis aperiam aspernatur fugiat, dicta reiciendis quae magni modi, voluptas culpa?</p>
+                    </div>
+
+                </div>
+                <div class="row my-5">
+                    <div class="col">
+                        <div class="card text-center py-3 bg-secondary text-white">
+                            <div class="card-body">
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita, amet temporibus.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- <section id="card-aaa">
+            <div class="container">
+                <div class="row">
+                    <div class="col">
+                        <div class="card-group">
+                            <div class="card">
+                                <img src="./img/carousel-1-1280x856.jpg" class="card-img-top" alt="">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card Title 1</h5>
+                                    <p class="card-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Similique, minima magni?</p>
+                                    <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                                        <a href="./card1.html" target="_blank"><button class="btn btn-success">Read More</button></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card">
+                                <img src="./img/carousel-1-1280x856.jpg" class="card-img-top" alt="">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card Title 1</h5>
+                                    <p class="card-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Similique, minima magni?</p>
+                                    <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                                        <a href="./card1.html" target="_blank"><button class="btn btn-success">Read More</button></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card">
+                                <img src="./img/carousel-1-1280x856.jpg" class="card-img-top" alt="">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card Title 1</h5>
+                                    <p class="card-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Similique, minima magni?</p>
+                                    <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                                        <a href="./card1.html" target="_blank"><button class="btn btn-success">Read More</button></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <section id="card">
+            <div class="container my-5">
+                <div class="row">
+                    <div class="card py-3 col-lg-3 col-md-6 col-sm-12">
+                        <img src="./img/carousel-1-1280x856.jpg" class="card-img-top" alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">Card Title 1</h5>
+                                <p class="card-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Similique, minima magni?</p>
+                                <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                                    <a href="./card1.html" target="_blank"><button class="btn btn-success">Read More</button></a>
+                                </div>
+                            </div>
+                    </div>
+
+                    <div class="card col-lg-3 col-md-6 col-sm-12">
+                        <img src="./img/carousel-1-1280x856.jpg" class="card-img-top" alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">Card Title 1</h5>
+                                <p class="card-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Similique, minima magni?</p>
+                                <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                                    <a href="./card1.html" target="_blank"><button class="btn btn-success">Read More</button></a>
+                                </div>
+                            </div>
+                    </div>
+
+                    <div class="card col-lg-3 col-md-6 col-sm-12">
+                        <img src="./img/carousel-1-1280x856.jpg" class="card-img-top" alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">Card Title 1</h5>
+                                <p class="card-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Similique, minima magni?</p>
+                                <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                                    <a href="./card1.html" target="_blank"><button class="btn btn-success">Read More</button></a>
+                                </div>
+                            </div>
+                    </div>
+
+                    <div class="card col-lg-3 col-md-6 col-sm-12">
+                        <img src="./img/carousel-1-1280x856.jpg" class="card-img-top" alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">Card Title 1</h5>
+                                <p class="card-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Similique, minima magni?</p>
+                                <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                                    <a href="./card1.html" target="_blank"><button class="btn btn-success">Read More</button></a>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio">
+            <div class="container">
+                <h2 class="text-center mb-5">Design & Video & Figma Portfolio</h2>
+
+            <!-- 검색어 -->
+                <input type="text" id="searchInput" class="form-control my-5" placeholder="검색어를 입력하세요...">
+
+            <!-- 검색버튼 -->
+                <div class="text-center mb-5">
+                    <button type="button" class="btn btn-primary filter-btn" data-filter="all">전체</button>
+                    <button type="button" class="btn btn-primary filter-btn" data-filter="design">디자인</button>
+                    <button type="button" class="btn btn-primary filter-btn" data-filter="video">영 상</button>
+                    <button type="button" class="btn btn-primary filter-btn" data-filter="figma">피그마</button>
+                </div>
+
+            <!-- 포트폴리오 아이템 -->
+                <div class="row" id="portfolio-items">
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item" data-category="design">
+                        <img src="./img/carousel-1-1280x856.jpg" alt="디자인 1" class="img-fluid" data-bs-toggle="modal" data-bs-target="#designModal1">
+                        <h4>디자인 프로젝트 1</h4>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item" data-category="design">
+                        <img src="./img/carousel-2-1280x856.jpg" alt="디자인 2" class="img-fluid" data-bs-toggle="modal" data-bs-target="#designModal2">
+                        <h4>디자인 프로젝트 2</h4>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item" data-category="video">
+                        <img src="./img/carousel-3-1280x856.jpg" alt="영상 1" class="img-fluid" data-bs-toggle="modal" data-bs-target="#videoModal1">
+                        <h4>영상 프로젝트 1</h4>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item" data-category="video">
+                        <img src="./img/carousel-1-1280x856.jpg" alt="영상 2" class="img-fluid" data-bs-toggle="modal" data-bs-target="#videoModal2">
+                        <h4>영상 프로젝트 2</h4>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item" data-category="figma">
+                        <img src="./img/carousel-1-1280x856.jpg" alt="피그마 1" class="img-fluid" data-bs-toggle="modal" data-bs-target="#figmaModal1">
+                        <h4>피그마 프로젝트 1</h4>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container my-5">
+                <div class="text-center">
+                    <h2 class="text-primary">Get in touch</h2>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing.</p>
+                </div>
+                <div class="row justify-content-center my-5">
+                    <div class="col-6">
+                        <form action="#">
+                            <label for="email" class="form-label">Email : </label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="Your@email.com">
+
+                            <div class="my-5">
+                                <label for="name" class="form-label">Name :</label>
+                                <input type="text" id="name" name="name" placeholder="e.g. 전원우" class="form-control">
+                            </div>
+
+                            <label for="subject" class="form-label">Subject</label>
+                            <select name="subject" id="subject" class="form-select">
+                                <option value="pricing">Pricing</option>
+                                <option value="technical">Technical</option>
+                                <option value="other">Other</option>
+                            </select>
+
+                            <div class="my-5">
+                                <label for="quary" class="form-label">Write a message</label>
+                                <textarea name="quary" id="quary" placeholder="Write a Message" class="form-control" style="height: 150px;"></textarea>
+                            </div>
+
+                            <div>
+                                <button type="submit" class="btn btn-success"> 전 송 </button>
+                                <button type="reset" class="btn btn-danger"> 취 소 </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- <section id="tabs">
+            <div class="container" data-aos="fade-up">
+                <div class="text-center">
+                    <h2 class="text-success">디자인 포트폴리오</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                </div>    
+            </div>
+
+            <div class="container" data-aos="fade-right" data-aos-delay="300">
+                <div class="row my-5">
+                    <div class="col-lg-3">
+                        <ul class="nav nav-tabs flex-column">
+                            <li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#tabs-tab-1">Cardiology</a></li>
+
+                            <li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#tabs-tab-2">Neurology</a></li>
+
+                            <li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#tabs-tab-3">Hepatology</a></li>
+
+                            <li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#tabs-tab-4">Pediatrics</a></li>
+
+                            <li class="nav-item"><a class="nav-link" data-bs-toggle="tab" href="#tabs-tab-5">Ophthalmology</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-9">
+                        <div class="tab-content">
+                            <div class="tab-pane active show" id="tabs-tab-1">
+                                <div class="row">
+                                    <div class="col-lg-8 order-2 order-lg-1">
+                                        <a href="./img/carousel-2-1280x856.jpg"><img src="./img/carousel-2-1280x856.jpg" alt="" class="img-fluid"></a>
+                                    </div>
+                                    <div class="col-lg-4 orde-1 order-lg-2">
+                                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="tab-pane" id="tabs-tab-2">
+                                <div class="row">
+                                    <div class="col-lg-8 order-2 order-lg-1">
+                                        <a href="./img/carousel-3-1280x856.jpg"><img src="./img/carousel-3-1280x856.jpg" alt="" class="img-fluid"></a>
+                                    </div>
+                                    <div class="col-lg-4 orde-1 order-lg-2">
+                                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <section id="tabs" class="tabs section my-5">
+
+        <!-- Section Title -->
+            <div class="container section-title" data-aos="fade-up">
+                <h2>Departments</h2>
+                <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+            </div><!-- End Section Title -->
+
+            <div class="container" data-aos="fade-up" data-aos-delay="100">
+                <div class="row">
+                    <div class="col-lg-3">
+                        <ul class="nav nav-tabs flex-column">
+                            <li class="nav-item">
+                                <a class="nav-link active show" data-bs-toggle="tab" href="#tabs-tab-1">Cardiology</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-bs-toggle="tab" href="#tabs-tab-2">Neurology</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-bs-toggle="tab" href="#tabs-tab-3">Hepatology</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-bs-toggle="tab" href="#tabs-tab-4">Pediatrics</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-bs-toggle="tab" href="#tabs-tab-5">Ophthalmologists</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-9 mt-4 mt-lg-0">
+                        <div class="tab-content">
+                            <div class="tab-pane active show" id="tabs-tab-1">
+                                <div class="row">
+                                    <div class="col-lg-8 details order-2 order-lg-1">
+                                        <a href="./img/carousel-2-1280x856.jpg"><img src="./img/carousel-2-1280x856.jpg" alt="" class="img-fluid"></a>
+                                    </div>
+                                    <div class="col-lg-4 text-center order-1 order-lg-2">
+                                        <h3>Cardiology</h3>
+                                        <p class="fst-italic">Qui laudantium consequatur laborum sit qui ad sapiente dila parde sonata raqer a videna mareta paulona marka</p>
+                                        <p>Et nobis maiores eius. Voluptatibus ut enim blanditiis atque harum sint. Laborum eos ipsum ipsa odit magni. Incidunt hic ut molestiae aut qui. Est repellat minima eveniet eius et quis magni nihil. Consequatur dolorem quaerat quos qui similique accusamus nostrum rem vero</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="tabs-tab-2">
+                                <div class="row">
+                                    <div class="col-lg-8 details order-2 order-lg-1">
+                                        <img src="./img/carousel-3-1280x856.jpg" alt="" class="img-fluid">
+                                    </div>
+                                    <div class="col-lg-4 text-center order-1 order-lg-2">
+                                        <h3>Neurology</h3>
+                                        <p class="fst-italic">Qui laudantium consequatur laborum sit qui ad sapiente dila parde sonata raqer a videna mareta paulona marka</p>
+                                        <p>Ea ipsum voluptatem consequatur quis est. Illum error ullam omnis quia et reiciendis sunt sunt est. Non aliquid repellendus itaque accusamus eius et velit ipsa voluptates. Optio nesciunt eaque beatae accusamus lerode pakto madirna desera vafle de nideran pal</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="tabs-tab-3">
+                                <div class="row">
+                                    <div class="col-lg-8 details order-2 order-lg-1">
+                                        <img src="./img/carousel-1-1280x856.jpg" alt="" class="img-fluid">
+                                    </div>
+                                    <div class="col-lg-4 text-center order-1 order-lg-2">
+                                        <h3>Hepatology</h3>
+                                        <p class="fst-italic">Eos voluptatibus quo. Odio similique illum id quidem non enim fuga. Qui natus non sunt dicta dolor et. In asperiores velit quaerat perferendis aut</p>
+                                        <p>Iure officiis odit rerum. Harum sequi eum illum corrupti culpa veritatis quisquam. Neque necessitatibus illo rerum eum ut. Commodi ipsam minima molestiae sed laboriosam a iste odio. Earum odit nesciunt fugiat sit ullam. Soluta et harum voluptatem optio quae</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="tabs-tab-4">
+                                <div class="row">
+                                    <div class="col-lg-8 details order-2 order-lg-1">
+                                        <img src="./img/carousel-2-1280x856.jpg" alt="" class="img-fluid">
+                                    </div>
+                                    <div class="col-lg-4 text-center order-1 order-lg-2">
+                                        <h3>Pediatrics</h3>
+                                        <p class="fst-italic">Totam aperiam accusamus. Repellat consequuntur iure voluptas iure porro quis delectus</p>
+                                        <p>Eaque consequuntur consequuntur libero expedita in voluptas. Nostrum ipsam necessitatibus aliquam fugiat debitis quis velit. Eum ex maxime error in consequatur corporis atque. Eligendi asperiores sed qui veritatis aperiam quia a laborum inventore</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="tabs-tab-5">
+                                <div class="row">
+                                    <div class="col-lg-8 details order-2 order-lg-1">
+                                        <img src="./img/carousel-3-1280x856.jpg" alt="" class="img-fluid">
+                                    </div>
+                                    <div class="col-lg-4 text-center order-1 order-lg-2">
+                                        <h3>Ophthalmologists</h3>
+                                        <p class="fst-italic">Omnis blanditiis saepe eos autem qui sunt debitis porro quia.</p>
+                                        <p>Exercitationem nostrum omnis. Ut reiciendis repudiandae minus. Omnis recusandae ut non quam ut quod eius qui. Ipsum quia odit vero atque qui quibusdam amet. Occaecati sed est sint aut vitae molestiae voluptate vel</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section><!-- /Tabs Section -->
+    </main>
+
+    <section id="modal_section">
+        <div class="container">
+            <div class="modal fade" id="designModal1" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">디자인 프로젝트 1</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <img src="./img/carousel-1-1280x856.jpg" alt="" class="img-fluid mb-3">
+                            <p>디자인 프로젝트 1에 대한 설명 ...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="modal fade" id="designModal2" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">디자인 프로젝트 2</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <img src="./img/carousel-2-1280x856.jpg" alt="" class="img-fluid mb-3">
+                            <p>디자인 프로젝트 2에 대한 설명 ...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="modal fade" id="videoModal1" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">영상 프로젝트 1</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="ratio ratio-16x9">
+                                <iframe src="https://www.youtube.com/embed/F2qZWD0F7rM?autoplay=1&mute=1&controls=1&" allowfullscreen></iframe>
+                            </div>
+                            <p>영상 프로젝트 1에 대한 설명 ...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="modal fade" id="videoModal2" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">영상 프로젝트 1</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <video width="100%" autoplay muted controls loop>
+                                <source src="./img/KakaoTalk_20250716_085132649.mp4" type="video/mp4">
+                                브라우저에서 영상을 지원하지 못하고 있습니다.
+                            </video>
+                            <p>영상 프로젝트 2에 대한 설명 ...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="figmaModal1" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">피그마 프로젝트 1</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <img src="./img/carousel-2-1280x856.jpg" alt="" class="img-fluid mb-3">
+                            <p>피그마 프로젝트 1에 대한 설명 ...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer text-center py-3 bg-dark">
+        <div class="container">
+            <a href="#" style="text-decoration: none;"><span class="text-white">Copyright 2025년 양효정</span></a>
+        </div>
+    </footer>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="./js/app.js"></script>
+</body>
+</html>
